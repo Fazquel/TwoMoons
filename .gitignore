@@ -1,0 +1,42 @@
+# Build output
+/build/
+/out/
+/cmake-build-*/
+/[Bb]in/
+/[Oo]bj/
+/x64/
+/x86/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+*.sln.docstates
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# IDE and editor
+.idea/
+.vscode/
+
+# Generated logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated game/build data (keep source assets and project files)
+/Builds/
+/Saved/
+/DerivedDataCache/
