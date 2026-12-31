@@ -1,0 +1,73 @@
+# Core Gameplay Direction
+
+**Status:** Confirmed direction; detailed mechanics remain in design.
+
+## Game identity
+
+Two Moons is a cooperative adventure RPG with settlement development and automation. Its primary play experience is exploration and adventure rather than continuous city-management administration.
+
+The intended exploration structure takes inspiration from classic Zelda games: a world to explore, areas to complete, challenges to overcome, and upgrades to discover. Scraps, supplies, and other finds support the larger objective of establishing a foothold and advancing the story.
+
+## Core play pattern
+
+The broad intended rhythm is:
+
+1. Explore the world and discover places, people, threats, and opportunities.
+2. Complete areas, overcome challenges, and find upgrades.
+3. Gather useful scraps, supplies, resources, and knowledge along the way.
+4. Choose an approach to a larger problem and play out its consequences.
+5. Use the resulting access, capabilities, relationships, or infrastructure to advance.
+
+This is a conceptual loop, not a finalized sequence that every activity must follow.
+
+## Three broad approaches
+
+Major objectives should support multiple approaches. Three broad strategies have been identified:
+
+### Establish an independent settlement
+
+The player can create a settlement, recruit people, and develop the infrastructure and capabilities needed to pursue scientific objectives. Existing settlements already possess much of what is required, but building independently can reduce dependence on their cooperation.
+
+This approach places more emphasis on construction, resource gathering, logistics, workforce development, and settlement management.
+
+### Cooperate with existing settlements
+
+The player can build friendly relationships, resolve conflicts, negotiate access, complete quests, and encourage settlements or factions to share resources.
+
+This approach can involve substantial exploration, questing, diplomacy, and relationship work. It can also strengthen existing communities through cooperation and shared resources.
+
+### Use force
+
+The player can make enemies and take access by force. Hostile settlement areas can be approached more like adventure dungeons: enemies and defended spaces present challenges, with significant opponents or bosses at the end of an area.
+
+This approach emphasizes combat and overcoming territorial defenses.
+
+## Shared objectives, different solutions
+
+These approaches should generally converge on shared major objectives rather than becoming three entirely separate campaigns. The player obtains the access, resources, facilities, knowledge, or cooperation needed by different means.
+
+Players may mix approaches. The categories are strategic options, not locked character classes or necessarily exclusive story paths.
+
+## Adventure and settlement management
+
+Normal gameplay uses a third-person 3D camera. Entering settlement management mode switches to an angled overhead 3D camera so the player can survey and edit the settlement.
+
+The camera change is a change of view and management interface, not a separate simulation. NPC schedules, construction, resource movement, and the multiplayer world continue to exist in the same world.
+
+## Main story and continued play
+
+The main story has a central planetary-saving objective. After the main story, players should be able to continue exploring, completing side quests, and developing towns and settlements. The game should support continued play until the group feels finished.
+
+## Multiplayer experience
+
+The game is designed for solo play as well as cooperative groups of up to 5 players. Players arrive as an expedition crew and work together to explore, establish a foothold, and progress toward the story's ending.
+
+## Still to be designed
+
+- World layout and region connectivity.
+- Area completion structure, dungeon-like spaces, and boss design.
+- Upgrade types and progression gates.
+- Exact rules for settlement access, diplomacy, hostility, and conquest.
+- How shared objectives evaluate different player solutions.
+- Co-op character progression, ownership, and participation rules.
+- Post-story activities and long-term world state.
