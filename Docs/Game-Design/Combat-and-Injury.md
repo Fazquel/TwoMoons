@@ -195,3 +195,39 @@ The exact ingredient, food products, corporate identity, CEO, pricing, and which
 ### Breathing and artificial respiration
 
 Synthetic replacement may also remove the need for biological breathing, depending on which body systems are replaced. Replacing the head or the torso/lung system are possibilities under consideration. An artificial system might generate breathable air or store compressed air and supply it over time. This is an exploratory concept, not yet a finalized rule; the body components required, air source, storage capacity, and operating limits remain open.
+
+
+## Complete android conversion and remote bodies
+
+Complete android conversion is a distinct state beyond replacing individual limbs or organs with cybernetics. The player's body becomes entirely mechanical and no longer has biological needs. The player's brain is preserved remotely in a storage container and controls the mechanical body.
+
+### Conversion consequences
+
+- Complete conversion eliminates biological needs.
+- The player suffers a reduction to Charisma through a “No Humanity” effect, reflecting the social and personal consequences of becoming fully mechanical.
+- Conventional medical facilities cannot treat the fully converted player.
+- The player's retained DNA makes reversal possible through cloning.
+
+### Multiple bodies and remote switching
+
+The player can own multiple android bodies and leave them at different places in the world, including owned houses. The player can remotely switch control to another body without travelling to it.
+
+When control switches, the previously controlled body shuts down in its current location. It remains physically present in the world, inactive and vulnerable. Secure locations such as the player's own houses are therefore preferable places to leave inactive bodies.
+
+### Inactive-body monitoring and alerts
+
+Inactive bodies independently monitor their surroundings and can send the player warnings about:
+- Intrusion or approaching threats
+- Attempts to steal the body
+- Vandalism
+- Unauthorized movement or transport of the body
+
+This monitoring does not give the player remote access to the body's vision or sensors. Player control and vision are paired: to see through a body's sensors, the player must switch control to that body. Inactive bodies can detect and report threats, but cannot physically defend themselves.
+
+### Theft, black-market handling, and recovery window
+
+Inactive bodies can be stolen, vandalized, or dismantled for scrap. Criminals may sell stolen bodies to black-market operators. A thief generally cannot operate a stolen body without access to the brain-storage and remote-control infrastructure.
+
+If the player reconnects to an inactive body before it is decommissioned, control can return almost immediately, potentially allowing the player to escape the theft or attempted dismantling.
+
+The exact consequences of a body being transported, sold, partially dismantled, or fully decommissioned before the player reconnects remain to be designed.
