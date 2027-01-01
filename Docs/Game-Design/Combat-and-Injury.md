@@ -247,3 +247,13 @@ The exact length of the timer, tracking technology, signal limitations, and the 
 When the player reaches the stolen body, recovery should support multiple approaches. The player can attempt to steal it back quietly, avoiding or bypassing whoever currently has it, or directly confront the thieves or new owners and take it back by force. The encounter should allow the player to choose an approach rather than forcing every recovery into combat.
 
 Rare, special recovery encounters can introduce unusual complications. One example is a group that hacks into the stolen android body and turns it against its original owner. The player must then fight their own body to reclaim it. This is an occasional set-piece encounter, not the standard outcome of every theft. Other distinctive recovery scenarios may be designed later.
+
+### Condition of a recovered body
+
+The condition and contents of a recovered body depend on what happened while it was stolen:
+
+- **Damage:** If the body has been damaged, the player must repair it or arrange for a technician to do the repairs.
+- **Removed equipment:** If thieves strip equipment from the body, the player must recover that equipment or replace it. Removed equipment should be left somewhere in the surrounding area, giving the player a fair opportunity to find and reclaim it rather than having it disappear without recourse.
+- **Modifications:** Thieves or new owners may modify the body. In some cases, the player will recover it with a different component installed. These changes should generally be designed as interesting, potentially beneficial additions or upgrades rather than arbitrary punishments. The player may end up with a new part they would not otherwise have acquired.
+
+The exact repair costs, equipment-search clues, and possible modifications remain to be designed.
