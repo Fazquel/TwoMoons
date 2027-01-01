@@ -531,6 +531,8 @@ Luck is a Secondary Stat representing a character's accumulated positive fortune
 - The value can increase through qualifying actions, discoveries, or collected objects that grant luck.
 - Some luck sources are conditional on possession. For example, a lucky rabbit's foot increases Luck while it remains in the character's inventory; removing or losing the item removes that item's contribution.
 - Higher Luck gradually biases favourable RNG outcomes in the character's favour. It influences probability rather than guaranteeing success.
+- Unfavourable or bad-luck outcomes are possible, but should be relatively uncommon.
+- Certain objects carry negative Luck bonuses/modifiers, reducing the character's Luck while their effect applies.
 - Luck can improve the chance of winning a gamble.
 - Luck can improve the chance of landing a hit when using assisted/auto-aim.
 - Luck can provide a chance to succeed in a social interaction when Communication is not high enough to guarantee success: the character may get lucky and phrase something well enough to succeed.
@@ -552,7 +554,8 @@ The following details should remain open until explicitly decided:
 - Exact Stamina accounting and non-biological power consumption for artificial limbs.
 - Exact Humanity thresholds and how each body modification changes Emotional Capacity, Sanity range, and recent moral-behaviour limits.
 - Exact Luck scaling, probability weighting, upper bounds, and how Luck interacts with skill-based success chances.
-- Which actions, discoveries, and collected objects grant permanent or conditional Luck, and how those bonuses stack or are lost.
+- Which actions, discoveries, and collected objects grant permanent or conditional positive or negative Luck modifiers, how they stack, and when their effects apply or are lost.
+- Exact frequency and probability rules for uncommon bad-luck outcomes.
 - Whether any additional Secondary Stats are needed after reviewing all gameplay systems.
 
 Do not silently convert proposals or examples into confirmed mechanics. Keep confirmed requirements distinct from open implementation details.
