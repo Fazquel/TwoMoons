@@ -119,3 +119,24 @@ A confirmed example is a spray-on wound-sealing foam:
 The product's final name, manufacturer, exact description, balancing, and detailed behaviour are not yet recorded here. The user has an existing catalogue of specific item concepts, names, descriptions, effects, and fictional manufacturers, which should be transcribed from their source material rather than replaced with invented examples.
 
 Treatment options, item classifications, application requirements, duration, and the distinction between emergency field treatment and longer-term medical care remain open for future design.
+
+
+## Prosthetic, cybernetic, artificial, and android body parts
+
+Replacing lost or damaged body parts with prosthetic, artificial, cybernetic, and android components is a major part of Two Moons' identity and character progression. These are not merely emergency accessibility options; body modification is a central theme and a significant avenue for changing the player's capabilities and physical identity.
+
+The player can replace missing limbs and other body parts with different forms of synthetic components. The precise categories, upgrade paths, functionality, trade-offs, and acquisition methods remain to be documented from the broader design discussions and the user's existing source material.
+
+### Body modification, health, and identity
+
+Increasingly synthetic body composition has consequences beyond appearance and equipment statistics. One established example is that the player's maximum health meter can become smaller as more of the body is replaced with android components: less biological body remains to circulate blood.
+
+The user interface and gameplay should subtly reflect this progressive loss of humanity. Body modification can feel powerful and exciting while also raising questions about what is lost as the character becomes increasingly synthetic.
+
+### Consciousness and the nature of the player character
+
+Body modification connects to one of the game's central themes: whether a consciousness remains the same consciousness after extensive synthetic replacement, or whether it becomes an algorithm reproducing something that resembles the original person.
+
+This question is reinforced by the player's own origin: the character is unknowingly a 3D-printed copy of themselves on Earth, not the original person who made the journey. Their identity and continuity are already uncertain before any voluntary body modification begins. Missions, narrative, interface details, and mechanics can explore the tension between increased capability and the possible hollowness or loss of humanity that accompanies becoming synthetic.
+
+This section records the confirmed thematic direction. Specific prosthetic models, body-part compatibility, mechanical effects, health calculations, and progression details are not yet specified here.
