@@ -232,4 +232,4 @@ If the player reconnects to an inactive body before it is decommissioned, contro
 
 The remote brain remains safe even if a body is lost. A replacement body can be produced using available materials or a spare body. If the player cannot immediately provide a replacement, a time-skip can serve as the recovery penalty.
 
-The exact consequences of a body being transported, sold, partially dismantled, or fully decommissioned before the player reconnects remain to be designed.
+If an inactive body is left unprotected and criminals successfully steal and scrap it, the player loses the body and the inventory it was carrying. Nothing is recovered from the scrapped body; the player's only retained possession is their mind, preserved remotely. The player must obtain or produce another body before resuming physical activity.
