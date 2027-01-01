@@ -152,7 +152,9 @@ This makes body modification broadly accessible without making every option equa
 
 If the player misses medical installments, the unpaid amount accumulates as outstanding debt. The debt can grow until it reaches a predetermined maximum. Once that threshold is reached, debt collectors begin pursuing the player wherever they are; they are not confined to the medical provider's location or the settlement where the procedure took place.
 
-Debt collectors can become aggressive if provoked. The exact threshold, collection methods, escalation rules, and consequences of resisting collection remain to be designed.
+Debt collectors can become aggressive if provoked. The player may be able to negotiate a reduced settlement through a skill-based interaction: collectors may accept less than the full balance because recovering most of the money is preferable to recovering nothing. The player's relevant skill level influences how much they can haggle the debt down. At low skill, the player is likely to owe and pay most of the original debt, or continue facing frequent interrogations from collectors. Higher skill can improve the negotiation outcome.
+
+The exact skill involved, negotiation formula, minimum settlement, interrogation frequency, collection methods, and escalation rules remain to be designed.
 
 ### Body modification, health, and identity
 
