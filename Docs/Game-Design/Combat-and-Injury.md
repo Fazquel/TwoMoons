@@ -103,3 +103,19 @@ Exact damage formulas, rates, treatment methods, recovery, and NPC-specific beha
 ## Design intent
 
 Combat should combine readable action with RPG uncertainty in normal directional combat, while hard aiming rewards direct player precision. Body damage should make combat outcomes tangible: an injury can change movement, equipment use, perception, consciousness, and the player's ability to continue fighting.
+
+
+## Field treatment and consumable medical products
+
+The game includes fictional medical and recreational drugs, including darkly comedic consumable products that can be used during combat or to manage injuries.
+
+A confirmed example is a spray-on wound-sealing foam:
+
+- It is applied as a liquid spray, then rapidly expands or sets into a very hard foam.
+- The product effectively cauterizes/seals the wound and stops bleeding.
+- It can be used on the stump after a limb has been lost to prevent continued blood loss.
+- It does not restore the missing limb; it addresses the immediate wound/bleeding problem.
+
+The product's final name, manufacturer, exact description, balancing, and detailed behaviour are not yet recorded here. The user has an existing catalogue of specific item concepts, names, descriptions, effects, and fictional manufacturers, which should be transcribed from their source material rather than replaced with invented examples.
+
+Treatment options, item classifications, application requirements, duration, and the distinction between emergency field treatment and longer-term medical care remain open for future design.
