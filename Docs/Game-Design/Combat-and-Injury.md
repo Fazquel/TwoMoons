@@ -180,6 +180,14 @@ There are also a small number of communities whose purpose is to serve as cultur
 
 The exact number, locations, membership, and degree of openness of these communities remain to be designed. Reactions elsewhere should continue to vary by local culture, history, reputation, and individual attitudes rather than applying a universal response to all NPCs.
 
+### Earning personal trust despite prejudice
+
+The player can overcome much of the distrust directed at cyborgs and androids, but this is earned through personal reputation rather than by changing everyone's broader beliefs about body modification. Completing the peaceful, settlement-based main-story missions has a particularly important effect. These actions resolve local problems and inadvertently improve life for a large portion of each settlement in meaningful ways.
+
+As a result, the majority of people in settlements the player helps can come to trust the player as an individual, even if they continue to distrust androids, cyborgs, or the faction associated with them in general. The player becomes an exception to their prejudice: they may still hold negative views about that category of people, but they know and trust this particular person because of what the player has done for them.
+
+Building this personal trust with at least the majority of the people needed to complete the main story is a key part of the peaceful settlement route. The intended outcome is not that the player single-handedly eliminates society's prejudice, but that meaningful actions and relationships allow them to earn acceptance from the people whose cooperation matters.
+
 This section records the confirmed thematic direction. Specific replacement models, body-part compatibility, mechanical effects, health calculations, payment amounts, and progression details are not yet specified here.
 
 
