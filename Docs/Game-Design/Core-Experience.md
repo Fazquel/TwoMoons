@@ -87,3 +87,12 @@ Body reconstruction and modification are integral to Two Moons' identity. Player
 Medical providers offer weekly or monthly payment plans, so players take on recurring payments rather than paying the entire reconstruction or replacement cost upfront. Affordability remains a meaningful constraint on which options a player chooses.
 
 Increasingly synthetic body composition can increase capability while changing the player's physical condition and sense of humanity. For example, the maximum health meter can shrink as android components replace biological body space needed to circulate blood. The game explores whether consciousness remains continuous through extensive modification, especially given that the player character is already unknowingly a 3D-printed copy rather than the original person who travelled to Earth. See [Combat and Body Damage](Combat-and-Injury.md) for the detailed injury and body-modification direction.
+
+
+### Biological needs, sleep deprivation, and cybernetic dependency
+
+Body modification can remove some ordinary biological needs, but synthetic replacements may introduce new dependencies. Sleep deprivation is planned as a graduated system informed by research into the effects of prolonged wakefulness, extending to approximately 128 hours awake; exact stages and effects remain to be documented from the user's research.
+
+Some cybernetics can eliminate the need to eat ordinary food. However, the dominant manufacturer of publicly available cybernetics has built an exploitative dependency into its systems: a special ingredient in its food products cannot be digested by humans, but the company's android skin/system can filter it out of ordinary food and use it as energy. Customers who buy these cybernetics become dependent on the corporation's food products to recharge.
+
+Artificial respiration is also being explored as a possible consequence of replacing the head or lung/torso systems, potentially using generated or stored compressed air. The implementation and exact replacement requirements are not yet decided.
