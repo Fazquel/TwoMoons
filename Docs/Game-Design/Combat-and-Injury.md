@@ -168,6 +168,12 @@ Body modification connects to one of the game's central themes: whether a consci
 
 This question is reinforced by the player's own origin: the character is unknowingly a 3D-printed copy of themselves on Earth, not the original person who made the journey. Their identity and continuity are already uncertain before any voluntary body modification begins. Missions, narrative, interface details, and mechanics can explore the tension between increased capability and the possible hollowness or loss of humanity that accompanies becoming synthetic.
 
+### Social distrust of cyborgs and androids
+
+Becoming a cyborg or a fully mechanical android carries immediate social consequences. Many people are uncomfortable around, distrustful of, or openly hostile toward people with cybernetic or android bodies. This distrust is rooted in the actions of an established faction that has been infiltrating communities, subverting people, and working to gain control of the region.
+
+A player who becomes a cyborg or android inherits the suspicion and resentment that the faction's past actions have created. NPCs may judge the player by their body and associate them with the faction, regardless of the player's actual loyalties or behaviour. This is a broad social consequence of body modification, not proof that the player belongs to or supports that faction. The exact differences in reactions to partial cybernetic conversion versus complete android conversion, and how individual NPCs or communities vary, remain to be designed.
+
 This section records the confirmed thematic direction. Specific replacement models, body-part compatibility, mechanical effects, health calculations, payment amounts, and progression details are not yet specified here.
 
 
