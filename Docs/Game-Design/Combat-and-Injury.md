@@ -148,6 +148,12 @@ The player therefore takes on recurring medical payments, such as weekly or mont
 
 This makes body modification broadly accessible without making every option equally affordable. The player's financial situation influences which replacements they can realistically choose and maintain.
 
+### Delinquency and debt collection
+
+If the player misses medical installments, the unpaid amount accumulates as outstanding debt. The debt can grow until it reaches a predetermined maximum. Once that threshold is reached, debt collectors begin pursuing the player wherever they are; they are not confined to the medical provider's location or the settlement where the procedure took place.
+
+Debt collectors can become aggressive if provoked. The exact threshold, collection methods, escalation rules, and consequences of resisting collection remain to be designed.
+
 ### Body modification, health, and identity
 
 Increasingly synthetic body composition has consequences beyond appearance and equipment statistics. One established example is that the player's maximum health meter can become smaller as more of the body is replaced with android components: less biological body remains to circulate blood.
