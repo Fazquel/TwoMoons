@@ -172,7 +172,13 @@ This question is reinforced by the player's own origin: the character is unknowi
 
 Becoming a cyborg or a fully mechanical android carries immediate social consequences. Many people are uncomfortable around, distrustful of, or openly hostile toward people with cybernetic or android bodies. This distrust is rooted in the actions of an established faction that has been infiltrating communities, subverting people, and working to gain control of the region.
 
-A player who becomes a cyborg or android inherits the suspicion and resentment that the faction's past actions have created. NPCs may judge the player by their body and associate them with the faction, regardless of the player's actual loyalties or behaviour. This is a broad social consequence of body modification, not proof that the player belongs to or supports that faction. The exact differences in reactions to partial cybernetic conversion versus complete android conversion, and how individual NPCs or communities vary, remain to be designed.
+A player who becomes a cyborg or android inherits the suspicion and resentment that the faction's past actions have created. NPCs may judge the player by their body and associate them with the faction, regardless of the player's actual loyalties or behaviour. This is a broad social consequence of body modification, not proof that the player belongs to or supports that faction. However, distrust is not universal; reactions vary substantially between communities and individuals.
+
+The faction associated with traditional body modification—including cosmetic and enhancement procedures such as breast augmentation, and more extreme but safely achievable changes to facial shape, tongues, noses, and eye colour—is generally accepting of people who modify their bodies. A player with a good reputation can generally find acceptance there, although some members remain wary because of the wider android threat and its history.
+
+There are also a small number of communities whose purpose is to serve as cultural mixing pots: places where people with different backgrounds and body types can live or gather without being judged for them. Some are isolated, while others are more accessible and integrated into the wider region. These locations provide the player with occasional safe social spaces and rest stops where they can feel accepted, rather than having every settlement or available area treat them as an outsider.
+
+The exact number, locations, membership, and degree of openness of these communities remain to be designed. Reactions elsewhere should continue to vary by local culture, history, reputation, and individual attitudes rather than applying a universal response to all NPCs.
 
 This section records the confirmed thematic direction. Specific replacement models, body-part compatibility, mechanical effects, health calculations, payment amounts, and progression details are not yet specified here.
 
