@@ -241,3 +241,9 @@ The player's mind remains technically connected to the stolen body even when the
 The theft creates a timed recovery mission. Its countdown represents the time remaining before the thieves modify or otherwise alter the body enough to break the connection or tracking capability, making the body impossible to locate through this method. The timer should be generous: the player must have time to finish what they are doing and decide when to pursue the recovery, rather than being forced to abandon all other activities immediately. The mission and countdown clearly communicate that the body is still traceable and recoverable, and what the approaching deadline means.
 
 The exact length of the timer, tracking technology, signal limitations, and the specific modifications that sever the connection remain to be designed. The central rule is that the player gets a substantial, clearly communicated opportunity to follow the signal and recover the body before it can become permanently lost.
+
+### Recovering the stolen body
+
+When the player reaches the stolen body, recovery should support multiple approaches. The player can attempt to steal it back quietly, avoiding or bypassing whoever currently has it, or directly confront the thieves or new owners and take it back by force. The encounter should allow the player to choose an approach rather than forcing every recovery into combat.
+
+Rare, special recovery encounters can introduce unusual complications. One example is a group that hacks into the stolen android body and turns it against its original owner. The player must then fight their own body to reclaim it. This is an occasional set-piece encounter, not the standard outcome of every theft. Other distinctive recovery scenarios may be designed later.
