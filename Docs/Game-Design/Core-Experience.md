@@ -62,6 +62,12 @@ The main story has a central planetary-saving objective. After the main story, p
 
 The game is designed for solo play as well as cooperative groups of up to 5 players. Players arrive as an expedition crew and work together to explore, establish a foothold, and progress toward the story's ending.
 
+## Combat and injury
+
+Combat has two modes: directional assisted targeting during normal movement, and hard aiming with strafing and direct manual target/body-part selection. Normal combat resolves attacks, hit/miss, critical results, and hit locations through RPG probabilities. Hard aiming removes automatic target highlighting and makes the player's aim determine the intended hit location.
+
+Individual body parts are simulated for the player and human NPCs. Injuries can impair or remove limbs, change movement and equipment use, and cause sensory or consciousness effects from head trauma. See [Combat and Body Damage](Combat-and-Injury.md) for the current detailed design.
+
 ## Still to be designed
 
 - World layout and region connectivity.
@@ -71,3 +77,4 @@ The game is designed for solo play as well as cooperative groups of up to 5 play
 - How shared objectives evaluate different player solutions.
 - Co-op character progression, ownership, and participation rules.
 - Post-story activities and long-term world state.
+- Detailed combat formulas, injury probabilities, treatment, and recovery.
