@@ -121,11 +121,32 @@ The product's final name, manufacturer, exact description, balancing, and detail
 Treatment options, item classifications, application requirements, duration, and the distinction between emergency field treatment and longer-term medical care remain open for future design.
 
 
-## Prosthetic, cybernetic, artificial, and android body parts
+## Body reconstruction, prosthetics, cybernetics, and android components
 
-Replacing lost or damaged body parts with prosthetic, artificial, cybernetic, and android components is a major part of Two Moons' identity and character progression. These are not merely emergency accessibility options; body modification is a central theme and a significant avenue for changing the player's capabilities and physical identity.
+Replacing or reconstructing body parts is a major part of Two Moons' identity and character progression. These are not merely emergency accessibility options; body modification is a central theme and a significant avenue for changing the player's capabilities and physical identity.
 
-The player can replace missing limbs and other body parts with different forms of synthetic components. The precise categories, upgrade paths, functionality, trade-offs, and acquisition methods remain to be documented from the broader design discussions and the user's existing source material.
+A player may pursue any of these options after losing a body part, or deliberately remove an existing biological body part to replace it. The options are broadly available through the island's advanced medical and body-modification technology, but availability is constrained by cost. The player decides what they can afford.
+
+### Replacement options and relative cost
+
+The established options form a progression in price and technological sophistication:
+
+- **Medical reconstruction:** A medical facility can print or reconstruct the player's original biological body part using advanced medical machinery. Even this comparatively direct route is expensive.
+- **Prosthetics:** The cheapest replacement option. Prosthetic parts provide a functional replacement without the advanced integration or premium presentation of higher-end alternatives.
+- **Cybernetics:** More advanced and integrated replacements. They are substantially more expensive than basic prosthetics.
+- **Android components:** The luxury option and most expensive tier. Android body parts are designed to preserve a human appearance, concealing their mechanical construction beneath artificial skin.
+
+“Artificial body part” is not currently a separate category. It is a broad descriptive phrase for manufactured replacements; the distinct options are medical reconstruction, prosthetics, cybernetics, and android components.
+
+The exact models, capabilities, compatibility, and mechanical differences within each option remain to be designed.
+
+### Medical costs and payment plans
+
+Reconstruction and replacement are expensive services. Medical providers allow patients to pay over time rather than requiring the full reconstruction or replacement cost upfront.
+
+The player therefore takes on recurring medical payments, such as weekly or monthly installments. Payment amounts vary according to the selected reconstruction or body-modification option. Basic prosthetics are relatively inexpensive, cybernetics cost considerably more, and android components are the premium luxury choice. Biological reconstruction is also expensive.
+
+This makes body modification broadly accessible without making every option equally affordable. The player's financial situation influences which replacements they can realistically choose and maintain.
 
 ### Body modification, health, and identity
 
@@ -139,4 +160,4 @@ Body modification connects to one of the game's central themes: whether a consci
 
 This question is reinforced by the player's own origin: the character is unknowingly a 3D-printed copy of themselves on Earth, not the original person who made the journey. Their identity and continuity are already uncertain before any voluntary body modification begins. Missions, narrative, interface details, and mechanics can explore the tension between increased capability and the possible hollowness or loss of humanity that accompanies becoming synthetic.
 
-This section records the confirmed thematic direction. Specific prosthetic models, body-part compatibility, mechanical effects, health calculations, and progression details are not yet specified here.
+This section records the confirmed thematic direction. Specific replacement models, body-part compatibility, mechanical effects, health calculations, payment amounts, and progression details are not yet specified here.
