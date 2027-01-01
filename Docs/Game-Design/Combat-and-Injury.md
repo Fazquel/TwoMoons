@@ -1,0 +1,95 @@
+# Combat and Body Damage
+
+**Status:** Confirmed design direction. Individual tuning values, exact injury probabilities, treatment, recovery, and implementation details remain to be designed.
+
+## Combat modes
+
+Two complementary combat modes are planned.
+
+### Normal combat — directional assisted targeting
+
+- The character faces the direction indicated by movement input (WASD / directional keys).
+- Attacks are made in the direction the character is facing.
+- The system highlights the enemy selected for the attack.
+- The attack resolves through RPG calculations rather than guaranteeing a hit. Relevant factors include character skill, distance, weapon characteristics, and other applicable combat factors.
+- Hit or miss, critical results, and the body part struck are determined through probability-based calculations.
+- In this mode, body-part selection is randomized according to hit-location probabilities.
+
+### Hard aim — direct manual targeting
+
+- The player deliberately aims the weapon forward.
+- Movement becomes strafing while aiming.
+- Automatic enemy highlighting/target selection is disabled.
+- The player chooses the actual target point.
+- The body part under the aim point is the intended hit location.
+- A shot that is accurately placed should very likely hit the selected location; this mode emphasizes player aim rather than automatic target and hit-location rolls.
+
+Normal combat prioritizes movement and convenience. Hard aim trades that assistance for direct control and precision.
+
+## Body-part simulation
+
+Damage is tracked on individual body parts rather than being represented only by a single health value. The system applies to the player and human NPCs.
+
+The body model includes independently simulated regions such as:
+
+- Head
+- Torso
+- Upper arms / biceps
+- Forearms
+- Hands
+- Thighs
+- Shins
+- Feet
+
+The exact anatomical subdivision and final hit-location table remain to be specified.
+
+## Injury types and severity
+
+Individual body parts can suffer a range of injuries, including:
+
+- Cuts and other wounds
+- Bruising and blunt trauma
+- Injuries severe enough to impair movement or use
+- Broken body parts that become unusable
+- Complete loss or tearing-off of a body part
+
+Injuries affect what the character can physically do, not just their available health.
+
+### Functional consequences
+
+Examples of established consequences include:
+
+- Losing one hand prevents normal use of weapons that require that hand. Two-handed weapons become extremely difficult to use.
+- Losing both hands prevents normal item use.
+- A broken or missing leg forces the character to hop.
+- With both legs broken or missing, the character must crawl or drag themselves.
+- Crippled limbs impair movement; broken limbs can prevent normal use.
+- Severe injury to multiple limbs can leave a character incapacitated, potentially leading to blackout, death, or rescue.
+
+## Head injuries and sensory effects
+
+Head injuries can affect consciousness and produce unusual sensory or visual impairments. Possible effects include:
+
+- Color blindness or complete loss of color perception
+- Nearsightedness or farsightedness
+- Partial or total blindness
+- Face blindness, causing NPC faces to become indistinguishable
+- Persistent headache effects represented by an irritating visual/screen effect
+- Loss of consciousness in sufficiently severe cases
+
+These effects are intended as meaningful gameplay consequences of injury. The examples are an established design direction; exact injury causes, duration, severity, and recovery rules remain open.
+
+## Other damage and conditions
+
+The broader body simulation also accounts for conditions such as bleeding, poisoning, and disease.
+
+- Blunt damage can reduce maximum available health.
+- Shots and cuts can cause ongoing bleeding.
+- Severe bleeding is time-sensitive.
+- Injury and condition effects can compound with physical impairment.
+
+Exact damage formulas, rates, treatment methods, recovery, and NPC-specific behaviour remain to be designed.
+
+## Design intent
+
+Combat should combine readable action with RPG uncertainty in normal directional combat, while hard aiming rewards direct player precision. Body damage should make combat outcomes tangible: an injury can change movement, equipment use, perception, consciousness, and the player's ability to continue fighting.
