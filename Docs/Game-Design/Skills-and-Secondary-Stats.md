@@ -524,6 +524,18 @@ Medical printers clone/print a replacement character when the player dies or bec
 - The printer allows recovery from most conditions at a cost, so many biological diseases/conditions are survivable through printing rather than permanent character loss.
 - Cancer is a progressive condition that deteriorates the character over time until treated or death.
 
+### Luck
+
+Luck is a Secondary Stat representing a character's accumulated positive fortune and its influence on favourable RNG outcomes.
+- Luck begins at **1**.
+- The value can increase through qualifying actions, discoveries, or collected objects that grant luck.
+- Some luck sources are conditional on possession. For example, a lucky rabbit's foot increases Luck while it remains in the character's inventory; removing or losing the item removes that item's contribution.
+- Higher Luck gradually biases favourable RNG outcomes in the character's favour. It influences probability rather than guaranteeing success.
+- Luck can improve the chance of winning a gamble.
+- Luck can improve the chance of landing a hit when using assisted/auto-aim.
+- Luck can provide a chance to succeed in a social interaction when Communication is not high enough to guarantee success: the character may get lucky and phrase something well enough to succeed.
+- Luck supplements relevant skills and circumstances; it does not replace them or make every uncertain action succeed.
+
 ## 9. Open details (not yet finalized)
 
 The following details should remain open until explicitly decided:
@@ -539,6 +551,8 @@ The following details should remain open until explicitly decided:
 - Exact biological maintenance requirements for each body configuration.
 - Exact Stamina accounting and non-biological power consumption for artificial limbs.
 - Exact Humanity thresholds and how each body modification changes Emotional Capacity, Sanity range, and recent moral-behaviour limits.
+- Exact Luck scaling, probability weighting, upper bounds, and how Luck interacts with skill-based success chances.
+- Which actions, discoveries, and collected objects grant permanent or conditional Luck, and how those bonuses stack or are lost.
 - Whether any additional Secondary Stats are needed after reviewing all gameplay systems.
 
 Do not silently convert proposals or examples into confirmed mechanics. Keep confirmed requirements distinct from open implementation details.
