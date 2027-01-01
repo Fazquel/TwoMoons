@@ -533,6 +533,8 @@ Luck is a Secondary Stat representing a character's accumulated positive fortune
 - Higher Luck gradually biases favourable RNG outcomes in the character's favour. It influences probability rather than guaranteeing success.
 - Unfavourable or bad-luck outcomes are possible, but should be relatively uncommon.
 - Certain objects carry negative Luck bonuses/modifiers, reducing the character's Luck while their effect applies.
+- The intended item distribution is approximately **18–19 positive-Luck items for every 1–2 negative-Luck items**. Negative-Luck items are deliberately uncommon.
+- Negative-Luck items should be tempting to use because of their otherwise desirable qualities or utility. Their negative Luck creates a trade-off: the player accepts the bad-luck effect and must overcome it for the item to become worthwhile and function normally in practice.
 - Luck can improve the chance of winning a gamble.
 - Luck can improve the chance of landing a hit when using assisted/auto-aim.
 - Luck can provide a chance to succeed in a social interaction when Communication is not high enough to guarantee success: the character may get lucky and phrase something well enough to succeed.
@@ -556,6 +558,7 @@ The following details should remain open until explicitly decided:
 - Exact Luck scaling, probability weighting, upper bounds, and how Luck interacts with skill-based success chances.
 - Which actions, discoveries, and collected objects grant permanent or conditional positive or negative Luck modifiers, how they stack, and when their effects apply or are lost.
 - Exact frequency and probability rules for uncommon bad-luck outcomes.
+- Specific design and balancing rules for negative-Luck items, including what makes each item tempting and how players overcome its drawback.
 - Whether any additional Secondary Stats are needed after reviewing all gameplay systems.
 
 Do not silently convert proposals or examples into confirmed mechanics. Keep confirmed requirements distinct from open implementation details.
