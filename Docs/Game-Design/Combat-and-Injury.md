@@ -185,9 +185,11 @@ Some cybernetic systems can eliminate the need to eat ordinary food. However, th
 - Humans cannot process this ingredient through ordinary digestion.
 - The corporation's android skin/system can filter the ingredient out of normal human food and use it as sustenance/energy.
 - This makes the corporation's food products the required charging source for users of these cybernetics.
-- Purchasing these widely available cybernetic components therefore creates an ongoing dependency on the corporation's food supply, effectively binding customers to its products.
+- The corporation sells its cybernetics at a loss, deliberately using the low hardware price to get people to convert. It expects to recover the subsidy and make substantial profit through recurring food sales to converted customers.
+- Competing cybernetic manufacturers do not impose this food restriction. Their systems are independent of the corporation's proprietary food supply, but their cybernetics are substantially more expensive.
+- Purchasing the dominant corporation's widely available cybernetic components therefore creates an ongoing dependency on its food supply, effectively binding customers to its products.
 
-The exact ingredient, food products, corporate identity, CEO, pricing, and whether every product line or only particular cybernetic models share this dependency remain to be specified.
+The exact ingredient, food products, corporate identity, CEO, pricing, and which specific product lines share this dependency remain to be specified.
 
 ### Breathing and artificial respiration
 
