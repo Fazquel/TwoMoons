@@ -78,3 +78,8 @@ Individual body parts are simulated for the player and human NPCs. Injuries can 
 - Co-op character progression, ownership, and participation rules.
 - Post-story activities and long-term world state.
 - Detailed combat formulas, injury probabilities, treatment, and recovery.
+
+
+## Body modification and identity
+
+Prosthetic, artificial, cybernetic, and android body parts are integral to Two Moons' identity. Replacing lost body parts and progressively modifying the body is a major gameplay system and a central thematic thread. Becoming increasingly synthetic can increase capability while also changing the player's physical condition and sense of humanity. For example, the maximum health meter can shrink as android components replace biological body space needed to circulate blood. The game explores whether consciousness remains continuous through extensive modification, especially given that the player character is already unknowingly a 3D-printed copy rather than the original person who travelled to Earth. See [Combat and Body Damage](Combat-and-Injury.md) for the detailed injury and body-modification direction.
