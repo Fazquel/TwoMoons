@@ -279,3 +279,16 @@ The condition and contents of a recovered body depend on what happened while it 
 - **Modifications:** Thieves or new owners may modify the body. In some cases, the player will recover it with a different component installed. These changes should generally be designed as interesting, potentially beneficial additions or upgrades rather than arbitrary punishments. The player may end up with a new part they would not otherwise have acquired.
 
 The exact repair costs, equipment-search clues, and possible modifications remain to be designed.
+
+
+## Skills and installed physical enhancements
+
+Physical capability is intended to come from both developed character skills and installed body modifications. Strength is one example of a physical skill or capability the player can improve through substantial practice and use; its exact place in the overall skill/attribute structure remains to be defined.
+
+Cybernetic and android components can provide an immediate increase in physical capability without requiring the player to level the corresponding skill. However, synthetic hardware does not naturally grow or develop through exercise. Its performance is therefore effectively fixed at the level of the installed component: it may initially outperform the player's current trained ability, while continued skill development can eventually surpass that component's capabilities.
+
+This makes body modification an alternative progression route rather than an automatic shortcut to the ultimate possible capability. A sufficiently advanced, potentially endgame component could still exceed even an endgame level of naturally developed skill. The relative ceilings depend on the component tier and remain to be balanced.
+
+The same general interaction can apply to enhancements beyond strength. Cybernetic or android eyes, arms, legs, and other components can alter perception, movement, physical interaction, combat performance, and other gameplay capabilities. These changes can also affect how NPCs respond to the player: modifications may influence conversation and social judgement as well as what the player can do in combat and ordinary gameplay.
+
+The precise skill list, progression rates, enhancement statistics, capability ceilings, and NPC response rules remain to be designed.
