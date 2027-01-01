@@ -188,6 +188,7 @@ Some cybernetic systems can eliminate the need to eat ordinary food. However, th
 - The corporation sells its cybernetics at a loss, deliberately using the low hardware price to get people to convert. It expects to recover the subsidy and make substantial profit through recurring food sales to converted customers.
 - Competing cybernetic manufacturers do not impose this food restriction. Their systems are independent of the corporation's proprietary food supply, but their cybernetics are substantially more expensive.
 - Purchasing the dominant corporation's widely available cybernetic components therefore creates an ongoing dependency on its food supply, effectively binding customers to its products.
+- The corporation could theoretically exploit this dependency by restricting food availability or manipulating prices. This is a looming vulnerability and part of what makes the arrangement frightening, but it is not currently planned as an active plotline or gameplay system.
 
 The exact ingredient, food products, corporate identity, CEO, pricing, and which specific product lines share this dependency remain to be specified.
 
