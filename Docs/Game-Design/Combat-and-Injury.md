@@ -186,7 +186,9 @@ The player can overcome much of the distrust directed at cyborgs and androids, b
 
 As a result, the majority of people in settlements the player helps can come to trust the player as an individual, even if they continue to distrust androids, cyborgs, or the faction associated with them in general. The player becomes an exception to their prejudice: they may still hold negative views about that category of people, but they know and trust this particular person because of what the player has done for them.
 
-Building this personal trust with at least the majority of the people needed to complete the main story is a key part of the peaceful settlement route. The intended outcome is not that the player single-handedly eliminates society's prejudice, but that meaningful actions and relationships allow them to earn acceptance from the people whose cooperation matters.
+The peaceful settlement missions act as decisive trust triggers for the NPCs affected by each settlement's resolution: an NPC either comes to trust the player because of the meaningful improvements the player brought about, or does not. The majority will consider the player's actions noble enough to make an exception to their distrust. This personal trust is important for securing the cooperation of the majority of NPCs required to complete the main story.
+
+Some NPCs will never come around to the player, but these individuals are not essential mission gatekeepers and do not block main-story completion. Instead, they can be involved in alternate approaches, optional routes, or other situational opportunities. Their willingness to interact may depend on the player's body type, identity, reputation, or chosen methods. Different NPCs can therefore become useful allies for different kinds of players and different approaches to a situation. They are interchangeable sources of alternate opportunities, not mandatory allies that every player must win over.
 
 This section records the confirmed thematic direction. Specific replacement models, body-part compatibility, mechanical effects, health calculations, payment amounts, and progression details are not yet specified here.
 
