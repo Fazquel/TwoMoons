@@ -3,6 +3,10 @@
 **Status:** Active design specification. Confirmed decisions are recorded as requirements; unresolved details are explicitly marked open.  
 **Scope:** Character skills, calculated secondary stats, body condition, survival, injury, medication, and humanity-dependent physiology.
 
+## Documentation maintenance
+
+Two Moons design decisions are recorded in this repository continuously, not only at major milestones. When a decision is confirmed, update the relevant documentation as soon as practical and before moving substantially onward to another topic. Keep confirmed decisions, proposals, and unresolved details distinct. Verify each successful GitHub write; never treat chat history as the sole project record.
+
 ## 1. Foundational distinction
 
 ### Skills
