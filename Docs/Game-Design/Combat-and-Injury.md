@@ -90,6 +90,16 @@ The broader body simulation also accounts for conditions such as bleeding, poiso
 
 Exact damage formulas, rates, treatment methods, recovery, and NPC-specific behaviour remain to be designed.
 
+
+## Previously established damage-resolution details
+
+- For contact-based attacks, character-model contact feeds into the RPG combat resolution; contact does not itself guarantee a successful hit.
+- Hit/miss, critical-hit, and hit-location outcomes are separate probability checks in assisted combat.
+- Blunt damage can reduce maximum available health.
+- Shots and cuts can cause bleeding that continues over time; severe bleeding is time-sensitive.
+- The wider body-condition simulation includes bleeding, poisoning, and disease.
+- Severe damage across multiple or all limbs can incapacitate a character and may lead to blackout, death, or rescue.
+
 ## Design intent
 
 Combat should combine readable action with RPG uncertainty in normal directional combat, while hard aiming rewards direct player precision. Body damage should make combat outcomes tangible: an injury can change movement, equipment use, perception, consciousness, and the player's ability to continue fighting.
