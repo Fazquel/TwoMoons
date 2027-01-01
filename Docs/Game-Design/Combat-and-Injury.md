@@ -230,4 +230,6 @@ Inactive bodies can be stolen, vandalized, or dismantled for scrap. Criminals ma
 
 If the player reconnects to an inactive body before it is decommissioned, control can return almost immediately, potentially allowing the player to escape the theft or attempted dismantling.
 
+The remote brain remains safe even if a body is lost. A replacement body can be produced using available materials or a spare body. If the player cannot immediately provide a replacement, a time-skip can serve as the recovery penalty.
+
 The exact consequences of a body being transported, sold, partially dismantled, or fully decommissioned before the player reconnects remain to be designed.
