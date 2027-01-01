@@ -169,3 +169,26 @@ Body modification connects to one of the game's central themes: whether a consci
 This question is reinforced by the player's own origin: the character is unknowingly a 3D-printed copy of themselves on Earth, not the original person who made the journey. Their identity and continuity are already uncertain before any voluntary body modification begins. Missions, narrative, interface details, and mechanics can explore the tension between increased capability and the possible hollowness or loss of humanity that accompanies becoming synthetic.
 
 This section records the confirmed thematic direction. Specific replacement models, body-part compatibility, mechanical effects, health calculations, payment amounts, and progression details are not yet specified here.
+
+
+## Sleep deprivation and synthetic-body needs
+
+Sleep deprivation is intended to have graduated gameplay effects based on the amount of time the character has remained awake. The design is informed by research into the stages and effects of prolonged human sleep deprivation, with effects extending to approximately 128 hours awake. The specific stage thresholds, symptoms, severity, and recovery rules have not yet been transcribed or finalized; they should follow the user's research rather than being invented as generic penalties.
+
+Body modification can change or remove ordinary biological requirements, but this does not necessarily make the character independent of external supplies.
+
+### Cybernetic food dependency
+
+Some cybernetic systems can eliminate the need to eat ordinary food. However, the most publicly available cybernetics are manufactured by a dominant corporation whose CEO has arranged a deliberately exploitative dependency:
+
+- The corporation's relevant cybernetic systems require a special, indigestible ingredient for energy.
+- Humans cannot process this ingredient through ordinary digestion.
+- The corporation's android skin/system can filter the ingredient out of normal human food and use it as sustenance/energy.
+- This makes the corporation's food products the required charging source for users of these cybernetics.
+- Purchasing these widely available cybernetic components therefore creates an ongoing dependency on the corporation's food supply, effectively binding customers to its products.
+
+The exact ingredient, food products, corporate identity, CEO, pricing, and whether every product line or only particular cybernetic models share this dependency remain to be specified.
+
+### Breathing and artificial respiration
+
+Synthetic replacement may also remove the need for biological breathing, depending on which body systems are replaced. Replacing the head or the torso/lung system are possibilities under consideration. An artificial system might generate breathable air or store compressed air and supply it over time. This is an exploratory concept, not yet a finalized rule; the body components required, air source, storage capacity, and operating limits remain open.
