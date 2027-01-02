@@ -562,3 +562,118 @@ The following details should remain open until explicitly decided:
 - Whether any additional Secondary Stats are needed after reviewing all gameplay systems.
 
 Do not silently convert proposals or examples into confirmed mechanics. Keep confirmed requirements distinct from open implementation details.
+
+
+## 10. Confirmed system review — 2027-01-01
+
+This section records the latest explicit review and approval of the initial Skills and Secondary Stats rosters. **Where earlier sections of this document conflict with the canonical rosters or rules below, this section takes precedence until the design is deliberately revised.** Older material is retained as historical context and may contain decisions that need reconciliation.
+
+### Canonical initial Skills roster
+
+The initial roster currently contains **23 Skills**.
+
+#### Character capabilities
+1. **Strength** — Raw physical force: striking, lifting, applying force, overcoming physical obstructions, and contributing force to activities such as mining.
+2. **Endurance** — Sustained physical performance and ability to withstand punishment; distinct from Health and Stamina.
+3. **Agility** — Speed, coordination, reflexes, evasion, and navigating through or around obstacles and hazards.
+4. **Accuracy** — Hand-eye coordination, precision, and fine motor control; contributes to precise attacks, firearm shot placement, throwing, and intricate assembly.
+5. **Communication** — Ability to think quickly and express oneself effectively; expands dialogue, questions, negotiation, recruitment, and social interaction options without guaranteeing favourable outcomes.
+6. **Intelligence** — Education, understanding, and general knowledge; supports knowledgeable/technical dialogue and determines general capability for increasingly advanced technological work. It does not automatically grant specific recipes, designs, or processes.
+7. **Melee** — Independent melee weapon proficiency; unlocks more advanced weapon types and improves proficiency across melee weapons.
+8. **Firearms** — Independent firearm proficiency; unlocks more advanced firearm types and improves proficiency across firearms.
+
+#### Gathering
+9. **Mining** — Identifies and extracts increasingly advanced ore and mineral resources.
+10. **Forestry** — Identifies and harvests increasingly advanced timber.
+11. **Farming** — Cultivates increasingly difficult and exotic plants and unlocks a wider variety of animals to raise.
+12. **Foraging** — Finds increasingly valuable wild foods and seeds, including resources in more difficult/higher-tier areas. Supplies seeds for advanced Farming and remains a source of wild food.
+13. **Hunting** — Unlocks increasingly challenging and exotic animal species and higher-tier hunting areas.
+14. **Fishing** — Unlocks increasingly difficult fish species and higher-tier fishing locations.
+15. **Salvaging/Scavenging** — Recovers resources and items from scavenging locations, including the three established dump-site types.
+
+#### Crafting and production
+16. **Blacksmithing** — Works metals and unlocks increasingly advanced metalworking and products.
+17. **Carpentry** — Handles general woodworking and wooden creations.
+18. **Construction** — Handles larger-scale or more complex building projects using a broader range of materials.
+19. **Cooking** — Prepares increasingly sophisticated dishes and food products using ingredients from gathering and farming.
+20. **Tailoring** — Produces increasingly advanced fabrics, clothing, protective garments, and other textile products.
+21. **Engineering** — Produces increasingly sophisticated devices, electronics, machinery, and technological components.
+22. **Mechanics** — Handles increasingly advanced mechanical systems, vehicle components, engines, machinery assembly, maintenance, and repairs.
+23. **Electronics** — Handles increasingly sophisticated circuits, computing components, electrical systems, sensors, and electronic devices.
+
+### Universal gathering and crafting progression
+
+All gathering and crafting Skills use tiered progression. As a Skill improves, it unlocks the ability to find or produce increasingly sophisticated, advanced, rare, or exotic resources and items. Each profession has its own tiers, materials, activities, and challenges; the shared rule does not make the professions interchangeable.
+
+- Gathering progression unlocks increasingly sophisticated or valuable resources and the ability to access more demanding resource opportunities and locations.
+- Crafting progression unlocks increasingly advanced materials, recipes, designs, and finished products.
+- Specific knowledge remains distinct from practical Skill. A high Skill level does not automatically grant every recipe, blueprint, or process.
+- Skills remain independently valuable and may synergize with other Skills.
+
+### Salvaging/Scavenging: dump-site progression and discovery
+
+There are **three distinct dump-site types**, each of which can appear at different levels according to the zone.
+
+- The same general dump-site type can appear in a low-level zone and a high-level zone.
+- A low-level example (such as a level 1 site) provides basic materials and common items.
+- A higher-level version (for example, a level 50 site) requires the corresponding Scavenging Skill level and provides more of the useful basic materials, as well as an expanded drop table with rarer and more exotic items.
+- Higher-level zones contain more valuable junk and higher-level versions of the dump-site types.
+
+Players may choose to focus a dump-site search on one material/item rather than collect a general assortment, but **a material can only be selected as a focus after it has been discovered at least once**.
+
+- Every material in the game is intended to appear in the dump-site focus list.
+- Undiscovered materials are visible but greyed out and cannot be selected.
+- Discovery can occur through a random scavenging result or exploration-based discovery.
+- Discovery by the player or any of their NPCs unlocks that material as a focus option.
+- Targeted scavenging remains distinct from general/random scavenging.
+
+### Canonical Secondary Stats roster
+
+The initial Secondary Stats roster contains **11 entries**:
+
+1. **Health** — The blood remaining in the body, specifically the blood still circulating correctly. Health is not a generic measure of all forms of survival or damage.
+2. **Bleed Out** — The current rate of blood loss, measured in millilitres per second (**mL/s**). It includes both external and internal bleeding.
+3. **Hydration** — Current body-water condition/percentage. Optimal hydration is the goal; falling below the optimal range causes increasingly severe negative effects.
+4. **Nutrition** — Nutritional value/condition. It depletes over time, like Hydration but at a different rate. Falling below the optimal range causes increasingly severe negative effects.
+5. **Lung Capacity** — Respiratory capacity and ability to take in, hold, and use oxygen; relevant to breath-holding and oxygen-dependent activities, including underwater survival.
+6. **Temperature** — Internal body temperature, influenced by environmental conditions, clothing, shelter, and activity. Moving outside the optimal range causes increasingly severe effects.
+7. **Rest** — Accumulated fatigue/sleep need. Sleep restores the character up to a Well Rested condition; continued wakefulness then causes progressive deterioration and increasing recovery needs. Exact awake-hour milestone effects are pending the user's existing notes and must not be invented.
+8. **Sanity** — Psychological condition that shifts in response to what the character does and experiences. Low Sanity can cause psychological damage. It interacts with the separate Good/Evil systems and their past/present layers to influence character presentation and how NPCs perceive the character. Examples include a good but psychologically damaged/depressed presentation, an evil but psychologically damaged/psychotic presentation, an evil but highly sane/high-functioning sociopath presentation, and a good, highly sane/model-citizen presentation. These are possible expressions, not fixed classes. Sanity is not itself a morality measure.
+9. **Stamina** — Immediately available physical energy for exertion. It is consumed by activities such as running, fighting, swimming, and climbing, and regenerates during recovery.
+10. **Drug Resistance** — A calculated measure of resistance to drugs and chemical substances, potentially influenced by biology, exposure, and body modifications. It is not a directly trained Skill.
+11. **Pain Resistance** — A calculated measure of how effectively the character tolerates and functions through pain; it can be influenced by injuries and biological or cybernetic body modifications. It is not a directly trained Skill.
+
+### Health, Bleed Out, and the Health-bar display
+
+Health and Bleed Out are separate measurements:
+
+- Health is the remaining/effectively circulating blood.
+- Bleed Out is the current rate of blood loss in mL/s, including internal and external bleeding.
+- Blood loss reduces the Health value over time. The filled red portion of the Health bar shrinks in the conventional way as Health decreases.
+- If a body part is suddenly lost, the character immediately loses the corresponding percentage of their total blood.
+- Losing a body part also reduces the character's maximum blood capacity: the overall Health bar becomes physically shorter because there is less body to contain blood.
+- Therefore, ordinary blood loss reduces the filled portion of the bar, while body-part loss reduces the bar's overall length. These effects should be visually distinguishable.
+- A character can die with their blood intact from other causes, including (for humans) prolonged wakefulness, starvation, dehydration, or drowning. Health is not a universal survival meter.
+
+### Body Part Conditions: separate injury system
+
+**Body Part Conditions are not Health and are not part of the Secondary Stats roster.** Each body part has its own physical condition and injury severity.
+
+The three severity tiers are:
+
+| Tier | Conditions |
+|---|---|
+| Tier 1 — Minor | Cuts and bruises; these occupy the same low severity tier. |
+| Tier 2 — Serious | Sprains and breaks. |
+| Tier 3 — Critical | Partial or complete loss of the body part. |
+
+Injuries can accumulate and overlap on a body part, potentially progressing toward more severe conditions. The severity tiers help the player gauge how close a body part is to severe injury and when treatment is needed. This body-part condition system operates separately from Health/blood.
+
+### Cross-stat distinctions retained
+
+- **Endurance vs. Stamina:** Endurance concerns sustained physical performance; Stamina is the immediately available energy pool.
+- **Endurance vs. Lung Capacity:** Endurance can improve breath-holding performance; Lung Capacity represents respiratory capability.
+- **Agility vs. Endurance for movement:** Both can improve running speed, but Agility improves speed without proportionally increasing Stamina cost.
+- **Health vs. Body Part Conditions:** Health tracks circulating blood; Body Part Conditions track local physical injuries and severity.
+- **Health vs. Bleed Out:** Health is remaining blood; Bleed Out is the rate at which blood is being lost.
+- **Sanity vs. Good/Evil:** Sanity is psychological condition; Good/Evil history and present behaviour are separate moral/reputation layers that interact with psychological presentation.
