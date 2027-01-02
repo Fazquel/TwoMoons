@@ -677,3 +677,74 @@ Injuries can accumulate and overlap on a body part, potentially progressing towa
 - **Health vs. Body Part Conditions:** Health tracks circulating blood; Body Part Conditions track local physical injuries and severity.
 - **Health vs. Bleed Out:** Health is remaining blood; Bleed Out is the rate at which blood is being lost.
 - **Sanity vs. Good/Evil:** Sanity is psychological condition; Good/Evil history and present behaviour are separate moral/reputation layers that interact with psychological presentation.
+
+## 11. Body Modification System — confirmed decisions (2027-01-01)
+
+### Modification categories
+
+Body modifications have five broad categories, progressing in capability and technological sophistication:
+
+1. **Minor body modifications** — Do not require loss or replacement of a limb/body part. They provide relatively small enhancements and can be visibly gruesome or physically intrusive.
+2. **Prosthetic parts** — Replace lost biological parts and primarily restore basic functionality; they are a functional crutch rather than an upgrade.
+3. **Robotic upgrades** — Home-built or modified robotic replacements that add specialized capabilities beyond basic prosthetics. Examples include a loaded leg that propels the character into higher jumps, or spiked feet that add bleeding damage to kicks/melee combos.
+4. **Cybernetics** — Advanced superhuman replacement parts.
+5. **Android parts** — Cybernetic-level replacement technology using biological-looking materials/tissues to conceal the machinery and make the character appear human to an uninitiated observer.
+
+These are distinct categories, not merely quality labels.
+
+### Modular body-part coverage
+
+Modifications can replace or augment individual parts, including:
+- Left and right hands independently.
+- Left and right feet independently.
+- Left and right arms independently.
+- Left and right legs independently.
+- Torso.
+- Left and right eyes independently.
+- Left and right ears independently.
+- Entire head.
+
+Parts are modular: a character can have different technologies or qualities on different sides or body regions. An individual hand or foot can be replaced separately from its arm or leg.
+
+### Quality, paired performance, and compatibility
+
+- Individual modifications/components can have different quality levels within their category.
+- For paired limbs, a weaker counterpart can limit the combined performance of the pair.
+- For running performance, the two legs' relevant capabilities are averaged. Example: a 90% capable leg paired with a 50% capable leg gives 70% combined running capability.
+- This averaging rule is established for paired-leg running performance; do not automatically apply it to every function without design review.
+- Some high-end components require other components of a sufficiently high technological tier or quality.
+- Low-tier components may be unable to operate an advanced system correctly. Depending on the combination, they may reduce performance or be incompatible altogether.
+
+### Maintenance, removal, replacement, and transfer
+
+- Modifications require maintenance; requirements differ by technology and component.
+- Advanced modifications may require specialized tools, parts, technicians, or facilities.
+- Modifications can generally be removed, replaced, upgraded, and transferred between characters.
+- Permanent installations are exceptionally rare, not the normal rule.
+- Neglect, faults, and damage can affect modification performance; exact deterioration and failure mechanics remain open.
+
+### Rare hostile/permanent exception
+
+A rare installed part may contain a hostile intelligence or malicious software that prevents removal and takes control of the character. Example: an apparently functional android replacement head contains a virus/personality construct created by its original user. It can alter the player's dialogue options and refuse uninstalling. If the player transfers to another synthetic body, the hostile intelligence can take control of that body and trigger a mission to track it down and recover the body. Resolving the encounter removes the virus and normalizes the head. This is a rare narrative exception, not a routine installation restriction.
+
+### Facility and acquisition requirements
+
+- **Biological part removal** requires a medical facility.
+- **Prosthetic replacement parts** and **robotic upgrade parts** are store-bought items.
+- **Cybernetic installation** requires a specialized facility.
+- **Cybernetic removal** is performed at a technical facility.
+- **Installing or repairing parts** requires an appropriate technical facility.
+- **Android parts** require a more advanced medical-technological center capable of connecting synthetic machinery with biological-looking skin/tissues.
+- If a cybernetic part is removed and the character wants the biological limb restored, a medical machine/facility is required for that restoration.
+- Facilities have their own technology tiers and can only perform procedures supported by their capabilities. Exact facility tiers, service lists, costs, and access requirements remain open.
+
+### Open implementation details
+
+- Exact quality grades and performance calculations for each modification category.
+- Which paired-part functions use averaging beyond the confirmed running example.
+- Exact maintenance intervals, failure states, repair costs, and required components.
+- Exact compatibility rules and component-tier thresholds.
+- Exact medical/technical facility tiers and procedures.
+- Exact biological restoration process and limitations.
+- Whether specific minor modifications require medical, technical, or both kinds of installation service.
+
