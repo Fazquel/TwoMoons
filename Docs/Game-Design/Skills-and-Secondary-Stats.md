@@ -748,3 +748,47 @@ A rare installed part may contain a hostile intelligence or malicious software t
 - Exact biological restoration process and limitations.
 - Whether specific minor modifications require medical, technical, or both kinds of installation service.
 
+## 12. Biological requirements and Pillager Company — confirmed decisions (2027-01-01)
+
+### Android biological maintenance
+
+Android parts use biological-looking skin/tissues connected to mechanical structures. Their biological side must remain alive and properly maintained.
+
+- Android configurations require small amounts of **Nutrition**, **Hydration**, and **Rest** to sustain their biological components.
+- These requirements are lower than those of a fully biological human, but they are not zero.
+- If the character does not adequately maintain these needs, the biological side can deteriorate.
+- The exact consumption rates, deterioration stages, symptoms, and repair/restoration procedures remain open.
+
+### Fully cybernetic characters
+
+- A character whose body is entirely cybernetic ordinarily does not need food or water for biological survival.
+- They do not need biological sleep for survival.
+- They still require appropriate mechanical/technical maintenance and any established non-biological power or component upkeep.
+- This ordinary independence from food and water has a deliberate manufacturer exception described below.
+
+### Pillager Company and its cyborg line
+
+**Pillager Company** is a fictional corporate umbrella run by **Mr. Pillager**. He owns and manages hundreds of smaller businesses, creating a one-stop commercial network for most goods and services a person could want.
+
+- Pillager Company provides a very broad range of goods and services, but at a cost.
+- Its full commercial presence is concentrated in the **human capital city**, the government's hub on the island.
+- The company controls the local economy to the point that people paid by Pillager are generally only able to spend their wages at Pillager-owned shops.
+- Currency may sometimes be traded with outsiders who have access to Pillager shops, but this is uncommon because Pillager outlets are scarce elsewhere on the island. This makes the currency's usefulness outside the company's network limited.
+- Pillager's business model and economic position embody human greed and corruption within the fiction.
+
+### Pillager cyborg exception
+
+Pillager deliberately removed the usual food-and-water independence from its line of otherwise fully cybernetic cyborgs.
+
+- Unlike ordinary fully cybernetic characters, these Pillager cyborgs still need to consume food and drink.
+- This is a deliberate design/manufacturing decision by Mr. Pillager, intended to preserve recurring demand for food and beverages and keep customers dependent on his commercial network.
+- It is not a general requirement of cybernetic technology and must not be applied to all cyborgs.
+
+### Open details
+
+- Exact Nutrition, Hydration, and Rest requirements for Android biological tissues.
+- Exact deterioration and recovery rules when Android biological needs are neglected.
+- Exact reason/implementation of the Pillager cyborg line's retained biological consumption requirements beyond the established deliberate commercial motive.
+- The precise wage, currency, shop-access, outsider-trading, and economic-control mechanics.
+- The detailed catalogue and geographic reach of Pillager's subsidiaries and services.
+
